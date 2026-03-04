@@ -62,4 +62,4 @@ streamlit run app.py
 ------------------------------------------------------------------------
 
 
-Built with by Sneha 
+Author :  Sneha 
