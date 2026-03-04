@@ -57,15 +57,9 @@ streamlit run app.py
 
 ## 🌍 Live Demo
 
-(Deploy on Streamlit Cloud and add your link here)
+(Deploy on Streamlit Cloud and https://evalforge-545rkwbudmdgb945boutdr.streamlit.app/)
 
 ------------------------------------------------------------------------
 
-## 📌 Resume Description (One-Line)
-
-AI-powered repository evaluation system that performs multi-dimensional
-project analysis with weighted scoring and interactive visualization.
-
-------------------------------------------------------------------------
 
 Built with by Sneha 
