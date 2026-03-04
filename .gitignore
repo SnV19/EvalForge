@@ -1,0 +1,5 @@
+temp_repos/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml

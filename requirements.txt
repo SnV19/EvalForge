@@ -1,0 +1,6 @@
+streamlit
+gitpython
+radon
+sentence-transformers
+torch
+plotly
